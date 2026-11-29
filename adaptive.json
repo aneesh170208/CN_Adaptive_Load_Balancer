@@ -1,0 +1,8 @@
+{
+  "total_requests": 120,
+  "successful": 0,
+  "failed": 120,
+  "avg_latency_ms": 0,
+  "throughput_rps": 769.3,
+  "distribution": {}
+}
